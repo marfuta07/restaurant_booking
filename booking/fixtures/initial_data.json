@@ -1,0 +1,56 @@
+[
+{
+  "model": "booking.service",
+  "pk": 7,
+  "fields": {
+    "title": "Живая музыка",
+    "description": "Играет джаз-бенд по пятницам",
+    "icon": "bi-music-note-beamed"
+  }
+},
+{
+  "model": "booking.service",
+  "pk": 8,
+  "fields": {
+    "title": "Wi-Fi",
+    "description": "Бесплатный интернет",
+    "icon": "bi-wifi"
+  }
+},
+{
+  "model": "booking.service",
+  "pk": 9,
+  "fields": {
+    "title": "Парковка",
+    "description": "Есть парковка для гостей",
+    "icon": "bi-car-front"
+  }
+},
+{
+  "model": "booking.table",
+  "pk": 1,
+  "fields": {
+    "number": 1,
+    "capacity": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "booking.table",
+  "pk": 2,
+  "fields": {
+    "number": 2,
+    "capacity": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "booking.table",
+  "pk": 3,
+  "fields": {
+    "number": 3,
+    "capacity": 6,
+    "is_active": true
+  }
+}
+]
